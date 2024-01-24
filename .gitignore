@@ -12,7 +12,6 @@ lcov.info
 **/*.DS_STORE
 
 # IDE files
-.vscode/
 
 # Ignore data files created by running the Docker Compose setup locally
 /docker/data/
@@ -33,3 +32,5 @@ lcov.info
 # Docker volumes and debug logs
 .postgres
 logfile
+config.bat
+node_modules
